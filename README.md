@@ -1,6 +1,6 @@
 <h2>$ whoami</h2>
 <br>
-My name is Lamyae. This GitHub is where I document my journey in AI Security, Cloud Security and anything I learn in between. I use it to showcase hands-on labs, projects, and continuous learning as I keep up with today's cyber landscape . 
+My name is Lamyae. I have 4 years of cybersecurity experience working as a SOC Analyst in a 24x7 SOC environment supporting multiple contracts. I am actively looking for positions in Cloud Security and Threat Detection. 
 <br>
 <br>
 
@@ -20,9 +20,9 @@ My name is Lamyae. This GitHub is where I document my journey in AI Security, Cl
   
 </p>
 <h2>$ ls repos</h2>
-- AI Red Teaming (COAE) prep
+- 
 <br>
-- Brute Force Detector
+- 
 <br>
-- The Azure Project
+- 
 
